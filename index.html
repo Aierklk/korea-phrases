@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩国旅游常用韩语</title>
+<style>
+  :root { --bg:#fbf7f2; --card:#ffffff; --ink:#2f2a26; --muted:#8a7f75; --accent:#e07a5f; --ko:#1f3a5f; --line:#efe6dc; --yy:#6b4f3a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; line-height:1.5; }
+  header { padding: 28px 20px 12px; max-width: 960px; margin: 0 auto; }
+  h1 { margin:0 0 8px; font-size: 28px; letter-spacing: .5px; }
+  header p { margin:0; color: var(--muted); font-size: 15px; }
+  #speech-status { margin-top: 6px; font-size: 13px; color: var(--accent); min-height: 1.2em; }
+  main { max-width: 960px; margin: 0 auto; padding: 12px 16px 40px; display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { main { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 960px) { main { grid-template-columns: 1fr 1fr 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; box-shadow: 0 2px 8px rgba(120,90,60,.06); display: flex; flex-direction: column; }
+  .top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .zh { font-size: 15px; color: var(--accent); font-weight: 600; }
+  .ko { font-size: 30px; font-weight: 700; color: var(--ko); margin: 4px 0 2px; word-break: keep-all; }
+  .yy { font-size: 16px; color: var(--yy); font-weight: 600; margin-top: 2px; }
+  .yy span { font-weight: 400; color: var(--muted); font-size: 13px; margin-right: 4px; }
+  .ro { font-size: 14px; color: var(--muted); font-style: italic; }
+  .note { margin-top: 8px; font-size: 13px; color: var(--ink); border-top: 1px dashed var(--line); padding-top: 8px; }
+  .play { flex: 0 0 auto; width: 48px; height: 48px; border-radius: 50%; border: none; background: var(--accent); color: #fff; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(224,122,95,.35); }
+  .play:hover { filter: brightness(1.05); }
+  .play:focus-visible { outline: 3px solid #f2b8a8; outline-offset: 2px; }
+  .play[aria-pressed="true"] { background: var(--ko); }
+  footer { text-align:center; color: var(--muted); font-size: 12px; padding-bottom: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>韩国旅游常用韩语</h1>
+  <p>给中文游客的随身小卡片：每条都有中文意思、韩文、中文谐音、罗马音和简单用法提示。点右边的播放按钮可以听韩语发音，播放中再点一次会停止。</p>
+  <div id="speech-status" role="status" aria-live="polite"></div>
+</header>
+<main>
+  <div class="card"><div class="top"><div><div class="zh">你好</div><div class="ko">안녕하세요</div><div class="yy"><span>谐音</span>安妞哈塞哟</div><div class="ro">an-nyeong-ha-se-yo</div></div><button class="play" type="button" data-text="안녕하세요" aria-label="播放：你好" aria-pressed="false">▶</button></div><div class="note">万能问候语，进店、问路前都可以先说这句。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">谢谢</div><div class="ko">감사합니다</div><div class="yy"><span>谐音</span>卡姆萨哈姆尼达</div><div class="ro">gam-sa-ham-ni-da</div></div><button class="play" type="button" data-text="감사합니다" aria-label="播放：谢谢" aria-pressed="false">▶</button></div><div class="note">正式且常用；口语也可以说 “고마워요”。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">对不起 / 不好意思</div><div class="ko">죄송합니다</div><div class="yy"><span>谐音</span>最颂哈姆尼达</div><div class="ro">joe-song-ham-ni-da</div></div><button class="play" type="button" data-text="죄송합니다" aria-label="播放：对不起" aria-pressed="false">▶</button></div><div class="note">道歉用；想叫住别人或借过时，也可以说 “실례합니다”（sil-lye-ham-ni-da，谐音：西列哈姆尼达）。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">多少钱</div><div class="ko">얼마예요?</div><div class="yy"><span>谐音</span>奥尔马耶哟</div><div class="ro">eol-ma-ye-yo?</div></div><button class="play" type="button" data-text="얼마예요" aria-label="播放：多少钱" aria-pressed="false">▶</button></div><div class="note">询问价格，语尾上扬。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">我要买这个</div><div class="ko">이거 살게요</div><div class="yy"><span>谐音</span>一高 萨尔给哟</div><div class="ro">i-geo sal-ge-yo</div></div><button class="play" type="button" data-text="이거 살게요" aria-label="播放：我要买这个" aria-pressed="false">▶</button></div><div class="note">指着商品说，表示决定购买。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">这个多少钱</div><div class="ko">이거 얼마예요?</div><div class="yy"><span>谐音</span>一高 奥尔马耶哟</div><div class="ro">i-geo eol-ma-ye-yo?</div></div><button class="play" type="button" data-text="이거 얼마예요" aria-label="播放：这个多少钱" aria-pressed="false">▶</button></div><div class="note">“이거”是“这个”，适合指着具体商品询问。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">我不懂</div><div class="ko">이해 못 했어요</div><div class="yy"><span>谐音</span>一海 莫 太搜哟</div><div class="ro">i-hae mot hae-sseo-yo</div></div><button class="play" type="button" data-text="이해 못 했어요" aria-label="播放：我不懂" aria-pressed="false">▶</button></div><div class="note">表示没听懂对方的话，语气礼貌。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">请再说一遍</div><div class="ko">다시 말해 주세요</div><div class="yy"><span>谐音</span>达西 马雷 朱塞哟</div><div class="ro">da-si mal-hae ju-se-yo</div></div><button class="play" type="button" data-text="다시 말해 주세요" aria-label="播放：请再说一遍" aria-pressed="false">▶</button></div><div class="note">希望对方重复；想让对方说慢一点可以说 “천천히 말해 주세요”。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">洗手间在哪里</div><div class="ko">화장실이 어디예요?</div><div class="yy"><span>谐音</span>华章西里 奥迪耶哟</div><div class="ro">hwa-jang-sil-i eo-di-ye-yo?</div></div><button class="play" type="button" data-text="화장실이 어디예요" aria-label="播放：洗手间在哪里" aria-pressed="false">▶</button></div><div class="note">找洗手间；换成别的地点时，把 “화장실” 换成目标名称即可。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">帮我拍照</div><div class="ko">사진 좀 찍어 주세요</div><div class="yy"><span>谐音</span>萨金 宗 几高 朱塞哟</div><div class="ro">sa-jin jom jji-geo ju-se-yo</div></div><button class="play" type="button" data-text="사진 좀 찍어 주세요" aria-label="播放：帮我拍照" aria-pressed="false">▶</button></div><div class="note">请路人帮忙拍照时说。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">好吃</div><div class="ko">맛있어요</div><div class="yy"><span>谐音</span>马西搜哟</div><div class="ro">ma-si-sseo-yo</div></div><button class="play" type="button" data-text="맛있어요" aria-label="播放：好吃" aria-pressed="false">▶</button></div><div class="note">夸食物好吃，常用来向店家表达满意。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">太贵了</div><div class="ko">너무 비싸요</div><div class="yy"><span>谐音</span>诺姆 比萨哟</div><div class="ro">neo-mu bi-ssa-yo</div></div><button class="play" type="button" data-text="너무 비싸요" aria-label="播放：太贵了" aria-pressed="false">▶</button></div><div class="note">表示价格太高，常在砍价前说。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">便宜一点</div><div class="ko">좀 싸게 해 주세요</div><div class="yy"><span>谐音</span>宗 萨给 海 朱塞哟</div><div class="ro">jom ssa-ge hae ju-se-yo</div></div><button class="play" type="button" data-text="좀 싸게 해 주세요" aria-label="播放：便宜一点" aria-pressed="false">▶</button></div><div class="note">在市场或小店讨价还价时使用。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">买单 / 结账</div><div class="ko">계산해 주세요</div><div class="yy"><span>谐音</span>给散 海 朱塞哟</div><div class="ro">gye-san-hae ju-se-yo</div></div><button class="play" type="button" data-text="계산해 주세요" aria-label="播放：买单" aria-pressed="false">▶</button></div><div class="note">在餐厅或商店结账时说。</div></div>
+  <div class="card"><div class="top"><div><div class="zh">我迷路了</div><div class="ko">길을 잃었어요</div><div class="yy"><span>谐音</span>给热尔 一罗搜哟</div><div class="ro">gi-reul i-reo-sseo-yo</div></div><button class="play" type="button" data-text="길을 잃었어요" aria-label="播放：我迷路了" aria-pressed="false">▶</button></div><div class="note">迷路求助时说；也可以接着问目的地在哪里。</div></div>
+</main>
+<footer>谐音和罗马音都只是近似发音，实际语调请以播放的发音为准。</footer>
+<script>
+(function () {
+  var synth = window.speechSynthesis;
+  var statusEl = document.getElementById('speech-status');
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.play'));
+  var current = null;   // button whose phrase is playing
+  var token = 0;        // invalidates callbacks from cancelled utterances
+
+  function setStatus(msg) { statusEl.textContent = msg || ''; }
+
+  function reset(btn) {
+    if (!btn) return;
+    btn.textContent = '▶';
+    btn.setAttribute('aria-pressed', 'false');
+    btn.setAttribute('aria-label', btn.getAttribute('aria-label').replace('停止', '播放'));
+  }
+
+  function markPlaying(btn) {
+    btn.textContent = '■';
+    btn.setAttribute('aria-pressed', 'true');
+    btn.setAttribute('aria-label', btn.getAttribute('aria-label').replace('播放', '停止'));
+  }
+
+  function koreanVoice() {
+    var voices = synth.getVoices() || [];
+    for (var i = 0; i < voices.length; i++) {
+      if (/^ko([-_]|$)/i.test(voices[i].lang)) return voices[i];
+    }
+    return null;
+  }
+
+  function speak(btn) {
+    var myToken = ++token;
+    synth.cancel();
+    if (current && current !== btn) reset(current);
+    var u = new SpeechSynthesisUtterance(btn.getAttribute('data-text'));
+    u.lang = 'ko-KR';
+    var v = koreanVoice();
+    if (v) u.voice = v;
+    u.rate = 0.9;
+    u.onend = function () {
+      if (myToken !== token) return;
+      reset(btn);
+      if (current === btn) current = null;
+    };
+    u.onerror = function (e) {
+      if (myToken !== token) return;
+      reset(btn);
+      if (current === btn) current = null;
+      if (e && (e.error === 'canceled' || e.error === 'interrupted')) return;
+      setStatus('这台设备没能播放语音，可以先参考谐音朗读。');
+    };
+    current = btn;
+    markPlaying(btn);
+    setStatus('');
+    synth.speak(u);
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (!synth || typeof SpeechSynthesisUtterance === 'undefined') {
+        setStatus('当前浏览器不支持语音播放，可以先参考谐音朗读。');
+        return;
+      }
+      if (current === btn) {
+        // Second click while playing: stop.
+        token++;
+        synth.cancel();
+        reset(btn);
+        current = null;
+        return;
+      }
+      // Not playing (or another phrase is playing): play, i.e. also replay after a stop.
+      speak(btn);
+    });
+  });
+
+  if (synth && synth.onvoiceschanged !== undefined) {
+    synth.onvoiceschanged = function () { synth.getVoices(); };
+  }
+  window.addEventListener('beforeunload', function () { if (synth) synth.cancel(); });
+})();
+</script>
+</body>
+</html>
